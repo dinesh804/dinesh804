@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Dinesh V 👋
 
-<!--
-**dinesh804/dinesh804** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Applied Data Science @ SRM IST Trichy
 
-Here are some ideas to get you started:
+🚀 Aspiring AI Engineer | Data Scientist | MLOps Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+* Python
+* Machine Learning
+* Deep Learning
+* Generative AI
+* RAG
+* FastAPI
+* Docker
+* Flutter
+* SQL
+* Power BI
+
+## Featured Projects
+
+### Cinematic Portfolio
+
+Modern interactive portfolio built with React, Vite, Three.js, and Vercel.
+
+### Employee Salary Prediction
+
+Machine learning model for salary estimation using Python and Scikit-learn.
+
+### MLOps Pipeline
+
+FastAPI + Docker + Prometheus + Grafana deployment pipeline.
+
+### RAG Chatbot
+
+Retrieval-Augmented Generation chatbot using LLMs and vector databases.
+
+## Connect With Me
+
+* LinkedIn
+* GitHub
+* Portfolio Website
